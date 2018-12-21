@@ -1,4 +1,4 @@
 Welcome to the shunting-yard_parser wiki!
 
-![](https://i.imgur.com/SU9hOKh.png)
-![](https://i.imgur.com/wYZzpqU.png)
+![OSX calculator parsing:](https://i.imgur.com/SU9hOKh.png)
+![Google parsing:](https://i.imgur.com/wYZzpqU.png)
